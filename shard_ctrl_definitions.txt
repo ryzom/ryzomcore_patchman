@@ -499,7 +499,8 @@ define lgs
 	cfgAfter	"lgs_gw.transportCmd l3s(open port="+ LGSL3Port +")",
 	cfgAfter };
 	cfgAfter SaveShardRoot = "../save_shard_lgs/";
-	cfgAfter SaveFilesDirectory = "../save_shard_lgs/";
+	// A folder for each logger service, as it deletes every minutely file it finds in its folder
+	cfgAfter SaveFilesDirectory = "../save_shard_lgs/"+AESAliasName+"/";
     
 define lgs_master
 	use lgs
